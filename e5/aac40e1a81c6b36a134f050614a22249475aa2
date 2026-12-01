@@ -1,0 +1,69 @@
+packages/contracts/src/settings.ts
+  s_a21ad3ee5a6432::t_d9875dd55eb1ff 413,1431,1473-1475,1955
+apps/server/src/speech/CloudSpeech.test.ts
+  s_a21ad3ee5a6432::t_f5403045fdb11f 13-41,83-88,93,95-98,100-102,107,124-127,138-178
+apps/mobile/src/components/ProviderIcon.tsx
+  s_a21ad3ee5a6432::t_08dcacdeda1d20 15,112-114
+apps/web/src/components/settings/VoiceSettingsPanel.tsx
+  s_a21ad3ee5a6432::t_0b64ae426874c6 15,20,167-173
+  s_a21ad3ee5a6432::t_37771c4da89f12 1431-1435,1785-1786,1792
+apps/web/src/i18n/translations/ru.json
+  s_a21ad3ee5a6432::t_c7962721f3010f 13278-13295
+apps/web/src/i18n/translations/zh.json
+  s_a21ad3ee5a6432::t_0dbeefd6629b16 13293-13310
+apps/server/src/sourceControl/sourceControlHostSecrets.test.ts
+  s_a21ad3ee5a6432::t_ca93d2a2607f22 179-184
+packages/contracts/src/speech.ts
+  s_a21ad3ee5a6432::t_203b9cc54c67c0 11,17,23,25,30
+apps/web/src/components/settings/settingsSearch.ts
+  s_a21ad3ee5a6432::t_56e36850b9dce4 629
+apps/web/src/i18n/translations/ko.json
+  s_a21ad3ee5a6432::t_7fe9a87eb2697a 13212-13228
+packages/shared/src/httpObservability.ts
+  s_a21ad3ee5a6432::t_20af1efbc80f5c 10-15
+apps/web/src/i18n/translations/pl.json
+  s_a21ad3ee5a6432::t_fb1f7294652c81 13287-13304
+apps/web/src/i18n/translations/pt-BR.json
+  s_a21ad3ee5a6432::t_40b793bcaf38fa 13279-13296
+apps/web/src/i18n/translations/fr.json
+  s_a21ad3ee5a6432::t_e4ad60833d017c 13279-13296
+docs/user/voice-input.md
+  s_a21ad3ee5a6432::t_52677836cfcb09 10
+apps/web/src/i18n/translations/en.json
+  s_a21ad3ee5a6432::t_c5d5c786e90893 13287-13304
+packages/client-runtime/src/providerClients.ts
+  s_a21ad3ee5a6432::t_2d799900132bef 43-49
+apps/server/src/serverSettings.test.ts
+  s_a21ad3ee5a6432::t_d175fe466cf82d 1889,1934,2170-2175,2188
+apps/web/src/i18n/translations/es.json
+  s_a21ad3ee5a6432::t_d8ac45b10e1ed8 13274-13291
+apps/web/src/i18n/translations/de.json
+  s_a21ad3ee5a6432::t_94a48f6cd08412 13279-13296
+apps/server/src/speech/CloudSpeech.ts
+  s_a21ad3ee5a6432::t_a1597c59a71f58 34-38,74-86,88,93,95-97,99-104,107,110-113,157,161,237-239
+apps/web/src/i18n/translations/sv.json
+  s_a21ad3ee5a6432::t_26b400c650f64a 13286-13303
+apps/web/src/components/settings/CloudVoiceConfiguration.tsx
+  s_a21ad3ee5a6432::t_e875fb0252c0ea 373,376
+  s_a21ad3ee5a6432::t_4c9838b7ad7a1d 234
+apps/web/src/components/settings/CloudVoiceConfiguration.browser.test.tsx
+  s_a21ad3ee5a6432::t_4a1279fd41010b 262-280
+apps/web/src/i18n/translations/ja.json
+  s_a21ad3ee5a6432::t_29351afcf7139e 13215-13231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e5aac40e1a81c6b36a134f050614a22249475aa2",
+  "prompts": {},
+  "sessions": {
+    "s_a21ad3ee5a6432": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b57d0d3-71c7-404f-b89a-a0dc3341aab0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Felix Boehm <188768+fb55@users.noreply.github.com>"
+    }
+  }
+}
