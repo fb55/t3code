@@ -1,0 +1,93 @@
+apps/mobile/src/components/ProviderIcon.tsx
+  s_a21ad3ee5a6432::t_f3a4d0c9279de8 15,112-114
+apps/mobile/src/features/settings/CloudVoiceSection.tsx
+  s_a21ad3ee5a6432::t_a1cb33864cbcc5 13-14,21,54,206,242-246,264-265,268,393-394,397,444-463,543
+apps/mobile/src/i18n/translations/de.json
+  s_a21ad3ee5a6432::t_73c1a50e24911b 3331
+apps/mobile/src/i18n/translations/en.json
+  s_a21ad3ee5a6432::t_94741dc8400585 3333
+apps/mobile/src/i18n/translations/es.json
+  s_a21ad3ee5a6432::t_1be86bf95cc75d 3326
+apps/mobile/src/i18n/translations/fr.json
+  s_a21ad3ee5a6432::t_5d9c2589361210 3326
+apps/mobile/src/i18n/translations/ja.json
+  s_a21ad3ee5a6432::t_83184f90fab010 3322
+apps/mobile/src/i18n/translations/ko.json
+  s_a21ad3ee5a6432::t_735e0551346a0c 3326
+apps/mobile/src/i18n/translations/pl.json
+  s_a21ad3ee5a6432::t_f0746331750f95 3332
+apps/mobile/src/i18n/translations/pt-BR.json
+  s_a21ad3ee5a6432::t_dcbfacf62914aa 3326
+apps/mobile/src/i18n/translations/ru.json
+  s_a21ad3ee5a6432::t_d7dc4163b40fb8 3332
+apps/mobile/src/i18n/translations/sv.json
+  s_a21ad3ee5a6432::t_0330f335962d46 3332
+apps/mobile/src/i18n/translations/zh.json
+  s_a21ad3ee5a6432::t_4df18984b34df3 3327
+apps/server/src/serverSettings.test.ts
+  s_a21ad3ee5a6432::t_ae71aca082b17f 1889,1934,2170-2175,2188
+apps/server/src/sourceControl/sourceControlHostSecrets.test.ts
+  s_a21ad3ee5a6432::t_4123d58fd9a645 179
+apps/server/src/speech/CloudSpeech.test.ts
+  s_a21ad3ee5a6432::t_b0a6cd697bdf16 55-60,213-281
+apps/server/src/speech/CloudSpeech.ts
+  s_a21ad3ee5a6432::t_ce45b6911f92c4 35-36,42-44,112-138,145,149,169-174,212,218,228-232,254-265,287-295
+apps/server/src/speech/http.ts
+  s_a21ad3ee5a6432::t_b03a9521b32b07 108,112,117
+apps/web/src/components/settings/CloudVoiceConfiguration.tsx
+  s_a21ad3ee5a6432::t_2f952d28ae45aa 18-19,25,91,180,201-205,244,248,256-263,284-304,329,342,536
+apps/web/src/components/settings/VoiceSettingsPanel.tsx
+  s_a21ad3ee5a6432::t_b52d5718947e26 15,166
+apps/web/src/i18n/translations/de.json
+  s_a21ad3ee5a6432::t_8c6eccb49ce4d8 8014
+apps/web/src/i18n/translations/en.json
+  s_a21ad3ee5a6432::t_99f8e89a828220 8020
+apps/web/src/i18n/translations/es.json
+  s_a21ad3ee5a6432::t_567043121c9275 8013
+apps/web/src/i18n/translations/fr.json
+  s_a21ad3ee5a6432::t_62811fc6d05f03 8014
+apps/web/src/i18n/translations/ja.json
+  s_a21ad3ee5a6432::t_3db8955f810d76 7977
+apps/web/src/i18n/translations/ko.json
+  s_a21ad3ee5a6432::t_e8ef895ddd3c4a 7979
+apps/web/src/i18n/translations/pl.json
+  s_a21ad3ee5a6432::t_77bb67590b98c6 7983
+apps/web/src/i18n/translations/pt-BR.json
+  s_a21ad3ee5a6432::t_30a96bb425b7a5 8013
+apps/web/src/i18n/translations/ru.json
+  s_a21ad3ee5a6432::t_eedd87b3173e0f 8013
+apps/web/src/i18n/translations/sv.json
+  s_a21ad3ee5a6432::t_34c49e41e47ece 8019
+apps/web/src/i18n/translations/zh.json
+  s_a21ad3ee5a6432::t_6010ba540f4de9 8030
+docs/user/voice-input.md
+  s_a21ad3ee5a6432::t_5ef8f7c278b21f 10
+packages/client-runtime/src/providerClients.ts
+  s_a21ad3ee5a6432::t_276e100c14d3d7 43-53
+packages/client-runtime/src/voice-input/environment.ts
+  s_a21ad3ee5a6432::t_5a623334bb069c 114,125-128
+packages/contracts/src/environmentHttp.ts
+  s_a21ad3ee5a6432::t_63766d531e99ad 57,876
+packages/contracts/src/settings.ts
+  s_a21ad3ee5a6432::t_fb7008fa988f17 58,414,1432,1474-1477,1957,1960
+packages/contracts/src/speech.ts
+  s_a21ad3ee5a6432::t_a80b0e69665b8c 11,17,23,25,30,33-44
+packages/shared/src/httpObservability.ts
+  s_a21ad3ee5a6432::t_f6c627274e5122 10-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "672116e8e1f7e58d056585d2a675885718dea7e9",
+  "prompts": {},
+  "sessions": {
+    "s_a21ad3ee5a6432": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b57d0d3-71c7-404f-b89a-a0dc3341aab0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Felix Boehm <188768+fb55@users.noreply.github.com>"
+    }
+  }
+}
