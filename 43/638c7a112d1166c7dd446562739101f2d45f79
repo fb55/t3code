@@ -1,0 +1,109 @@
+packages/contracts/src/settings.ts
+  s_a21ad3ee5a6432::t_fb7008fa988f17 67-68,417,429,1454,1500,2236,2239
+apps/mobile/src/components/ProviderIcon.tsx
+  s_a21ad3ee5a6432::t_f3a4d0c9279de8 17
+apps/server/src/speech/CloudSpeech.ts
+  s_a21ad3ee5a6432::t_daeb7996dcd93f 19
+  s_a21ad3ee5a6432::t_ce45b6911f92c4 150-168,174-176,322-373,386-393,397,429-433,435,460,876-912,916,922,932-944,955-958,965-976,978-979,983,986-992,1002,1006-1014
+  s_a21ad3ee5a6432::t_07fed4af3971a1 15
+apps/server/src/speech/http.ts
+  s_a21ad3ee5a6432::t_b03a9521b32b07 296,300,305
+  s_a21ad3ee5a6432::t_bb6b706a0a511d 369
+apps/server/src/settingsSecrets.ts
+  s_a21ad3ee5a6432::t_3f732ff613f3b7 10,311,333
+  s_a21ad3ee5a6432::t_d6355c594575bc 372-377
+packages/client-runtime/src/voice-input/index.ts
+  s_a21ad3ee5a6432::t_2cca6e4c53a626 39
+apps/server/src/serverSettings.ts
+  s_a21ad3ee5a6432::t_0df909ef9d5841 1529
+packages/shared/src/httpObservability.ts
+  s_a21ad3ee5a6432::t_f6c627274e5122 10-16
+apps/web/src/speech/browserVoiceInput.ts
+  s_a21ad3ee5a6432::t_4f15ae32552cad 20-25,39,93,96,98
+apps/web/src/i18n/translations/es.json
+  s_a21ad3ee5a6432::t_7e9f20c5767c34 23119,23145-23146,23147-23148,23150,23158,23231
+packages/contracts/src/speech.ts
+  s_a21ad3ee5a6432::t_a80b0e69665b8c 25,32,34,40,43-61
+  s_a21ad3ee5a6432::t_a31512efb75925 125-133
+apps/web/src/components/settings/VoiceSettingsPanel.tsx
+  s_a21ad3ee5a6432::t_b52d5718947e26 21
+  s_a21ad3ee5a6432::t_edad9b56dc8d61 1353-1356
+apps/web/src/i18n/translations/ja.json
+  s_a21ad3ee5a6432::t_b6166d4177aae0 22096,22122-22123,22124-22125,22127,22136,22201
+apps/web/src/components/settings/settingsSearch.ts
+  s_a21ad3ee5a6432::t_3f8f149c7bca76 675
+apps/web/src/i18n/translations/pl.json
+  s_a21ad3ee5a6432::t_16e097a0f5bc3e 24754,24780-24781,24782-24783,24785,24793,24866
+apps/web/src/components/settings/CloudVoiceConfiguration.tsx
+  s_a21ad3ee5a6432::t_64af40ed3ddd18 10
+  s_a21ad3ee5a6432::t_2f952d28ae45aa 19,25-26,28,54,88,99,106,132-133,214-216,218,228,236-239,276-277,279,281,288,293,303-305,316,335-336,338-367,369-371,415,477,480
+apps/web/src/i18n/translations/sv.json
+  s_a21ad3ee5a6432::t_4362f7c4b9812a 22960,22986-22987,22988-22989,22991,22999,23072
+packages/contracts/src/speech.test.ts
+  s_a21ad3ee5a6432::t_8b211e2a8a4cad 6,49-73
+packages/client-runtime/src/providerClients.ts
+  s_a21ad3ee5a6432::t_276e100c14d3d7 50-60
+packages/client-runtime/src/voice-input/pickerModels.ts
+  s_a21ad3ee5a6432::t_abdb011482217c 1-47
+apps/web/src/i18n/translations/zh.json
+  s_a21ad3ee5a6432::t_59cade7bbb612c 21582-21583,21584-21585,21586,21595,21598,21660
+apps/server/src/speech/http.test.ts
+  s_a21ad3ee5a6432::t_7689f022c1fe19 281,285-286,289,401-411
+apps/web/src/i18n/translations/de.json
+  s_a21ad3ee5a6432::t_8c99c8727e2acf 23190,23216-23217,23218-23219,23221,23229,23302
+packages/contracts/src/environmentHttp.ts
+  s_a21ad3ee5a6432::t_c8b34a765fa757 1034,1036
+  s_a21ad3ee5a6432::t_c19b8957b3a36f 1033
+  s_a21ad3ee5a6432::t_63766d531e99ad 71,73,1000
+apps/mobile/src/features/settings/CloudVoiceSection.tsx
+  s_a21ad3ee5a6432::t_c00e700fe75dc9 4
+  s_a21ad3ee5a6432::t_a1cb33864cbcc5 15-18,26,59,81,102-105,114,169,185,213,226-227,230,377-379,381-384,387-388,392,397,402,416,426-427,429-431,433-436,438-454
+apps/web/src/i18n/translations/en.json
+  s_a21ad3ee5a6432::t_d09aae7d1495eb 22851-22852,22853-22854,22856,22858,22868,22930
+apps/server/src/speech/CloudSpeech.test.ts
+  s_a21ad3ee5a6432::t_b0a6cd697bdf16 286-293,295-387,401,409,452-453,459-460,470-474,476-481,488-492,500-501,503,509-511,513,517-518,538,554-555,561,567-570,572-577,579,590-595,599,601,609,611-613,615,619,621-622
+  s_a21ad3ee5a6432::t_1d3e5f70a3ebeb 388-400,402-408,410-443,445-451,454-456,487,521-526,528-531,540-545,547-553,556-558,580-582,589
+  s_a21ad3ee5a6432::t_59b8322fd671a6 508,512,514,516,519-520,527,532,535-537,614,616,620
+  s_a21ad3ee5a6432::t_39c6480bc70f57 457-458,461-469,482-486,493-499,502,504-507,515,533-534,539,602
+  s_a21ad3ee5a6432::t_0c55d3c59e90b2 559-560,562-566,578,583-588,596-598,600,603-608,610,617-618
+packages/client-runtime/src/voice-input/pickerModels.test.ts
+  s_a21ad3ee5a6432::t_dfeb4da414805f 1-65
+apps/web/src/i18n/translations/ko.json
+  s_a21ad3ee5a6432::t_1c1b196c17f7f3 21956,21964,21966,21968-21969,21970,21972,22034
+apps/web/src/i18n/translations/pt-BR.json
+  s_a21ad3ee5a6432::t_0ac95ff8c696e2 23128,23154-23155,23156-23157,23159,23167,23240
+packages/client-runtime/src/voice-input/environment.ts
+  s_a21ad3ee5a6432::t_6072edbc3d6048 15,92-95,100-101
+  s_a21ad3ee5a6432::t_5a623334bb069c 125,136-139
+apps/mobile/src/features/voice-input/voiceDestination.ts
+  s_a21ad3ee5a6432::t_704ba5e1a4e180 11-12,52,58,149,237-250
+  s_a21ad3ee5a6432::t_062dd89be838c3 8
+apps/web/src/components/settings/CloudVoiceConfiguration.browser.test.tsx
+  s_a21ad3ee5a6432::t_1af6c1f6aba4ea 318-376,381-383,392-394,405,447,462-464
+  s_a21ad3ee5a6432::t_95a41de02a0fea 384-391,395-404
+apps/web/src/i18n/translations/fr.json
+  s_a21ad3ee5a6432::t_5513d03ff44592 23226,23252-23253,23254-23255,23257,23265,23338
+apps/server/src/serverSettings.test.ts
+  s_a21ad3ee5a6432::t_ae71aca082b17f 1035,1081,1109-1155,1364-1367,1369-1370,1384
+  s_a21ad3ee5a6432::t_d8812943b271b4 33-36
+apps/web/src/i18n/translations/ru.json
+  s_a21ad3ee5a6432::t_e68b0b50e54bb8 24592,24618-24619,24620-24621,24623,24631,24714
+apps/web/src/speech/useEnvironmentSpeechInput.ts
+  s_a21ad3ee5a6432::t_6156590416c7ab 139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "43638c7a112d1166c7dd446562739101f2d45f79",
+  "prompts": {},
+  "sessions": {
+    "s_a21ad3ee5a6432": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b57d0d3-71c7-404f-b89a-a0dc3341aab0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
