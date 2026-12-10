@@ -1,0 +1,32 @@
+apps/server/src/vcs/GitVcsDriverCore.test.ts
+  s_663efcbab2b69a::t_ac251fafcac132 293,302-312,333-342
+  s_663efcbab2b69a::t_914d42b699858b 4118-4127,4129-4131,4133-4155,4159-4161,4163-4188,4190-4194
+  s_663efcbab2b69a::t_cff65f3ea71fa7 4128,4132,4189
+  s_663efcbab2b69a::t_106f99b4501a9e 290-292,294-301,313-331
+  s_663efcbab2b69a::t_e79e580d0b78a9 332,4156-4158,4162
+apps/server/src/vcs/GitVcsDriverCore.ts
+  s_663efcbab2b69a::t_27b3eafb4e8f5c 244,993,1049,1637
+  s_663efcbab2b69a::t_a31439aa92ca46 1461-1462
+  s_663efcbab2b69a::t_fda4b017fb495e 1492-1493
+  s_663efcbab2b69a::t_215a40694545cb 5680,5686,5702,5704
+  s_663efcbab2b69a::t_63d0684031ce9a 5681-5685,5687-5692,5696,5699-5701,5703,5705-5716,5721,5724,5738-5742,5745,5750-5751
+  s_663efcbab2b69a::t_cc0012dbbd591b 1463-1470,1480,1491,1494-1504
+apps/server/src/vcs/GitVcsDriver.ts
+  s_663efcbab2b69a::t_27b3eafb4e8f5c 68-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9bde73ca167496d7ccad67ade3f8e4e8acf63a6e",
+  "prompts": {},
+  "sessions": {
+    "s_663efcbab2b69a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d6e5be13-0cbc-4163-8a52-0d736be698c5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
