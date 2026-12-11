@@ -1,0 +1,29 @@
+apps/server/src/speech/http.test.ts
+  s_e03b842bb62351::t_b9dbfa385e442b 183-197
+apps/server/src/speech/http.ts
+  s_a21ad3ee5a6432::t_eb7228b1c86949 74-80,190,204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5319db0e9946454a208ff3b39c5cb816589c7a1",
+  "prompts": {},
+  "sessions": {
+    "s_a21ad3ee5a6432": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b57d0d3-71c7-404f-b89a-a0dc3341aab0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Felix Boehm <188768+fb55@users.noreply.github.com>"
+    },
+    "s_e03b842bb62351": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a8a43c7d-84c6-45b6-b067-66affb591a30",
+        "model": "unknown"
+      },
+      "human_author": "Felix Boehm <188768+fb55@users.noreply.github.com>"
+    }
+  }
+}
